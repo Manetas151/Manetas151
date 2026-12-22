@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey, I’m George 👋
 
 <!--
 **Manetas151/Manetas151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
